@@ -19,15 +19,21 @@
     </xs:element>
   </xs:schema>
   <ChiTietHoaDon>
-    <MaHD>HD051225001</MaHD>
+    <MaHD>HD161225001</MaHD>
     <MaSP>SP002</MaSP>
     <SoLuong>1</SoLuong>
     <DonGia>3500000</DonGia>
   </ChiTietHoaDon>
   <ChiTietHoaDon>
-    <MaHD>HD051225001</MaHD>
+    <MaHD>HD161225001</MaHD>
+    <MaSP>SP001</MaSP>
+    <SoLuong>2</SoLuong>
+    <DonGia>28000</DonGia>
+  </ChiTietHoaDon>
+  <ChiTietHoaDon>
+    <MaHD>HD161225002</MaHD>
     <MaSP>SP003</MaSP>
-    <SoLuong>1</SoLuong>
+    <SoLuong>2</SoLuong>
     <DonGia>25000</DonGia>
   </ChiTietHoaDon>
 </Root>

@@ -54,10 +54,6 @@ namespace QuanLyTruyenVaVatPham.Class
         // Xóa hóa đơn (nếu cần hủy)
         public void Xoa(string maHD)
         {
-            // Xóa cả chi tiết trước
-            fx.ExecuteSQL($"DELETE FROM ChiTietHoaDon WHERE MaHD = '{maHD}'"); // nếu có dùng SQL
-            fx.Xoa("ChiTietHoaDon", "ChiTietHoaDon", "MaHD", maHD);
-
             fx.Xoa("HoaDon", "HoaDon", "MaHD", maHD);
         }
     }

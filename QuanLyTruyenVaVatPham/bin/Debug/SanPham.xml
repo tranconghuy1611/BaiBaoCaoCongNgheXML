@@ -48,4 +48,13 @@
     <SoLuongTon>80</SoLuongTon>
     <HinhAnh>Images/jjk25.jpg</HinhAnh>
   </SanPham>
+  <SanPham>
+    <MaSP>SP007</MaSP>
+    <TenSP>Luffy</TenSP>
+    <MaLoai>2</MaLoai>
+    <TacGia_HangSX>Good Smile Company</TacGia_HangSX>
+    <GiaBan>4000000</GiaBan>
+    <SoLuongTon>8</SoLuongTon>
+    <HinhAnh>Images/luffy.jpg</HinhAnh>
+  </SanPham>
 </Root>

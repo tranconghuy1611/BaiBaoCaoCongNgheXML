@@ -13,7 +13,7 @@ namespace QuanLyTruyenVaVatPham.Class
 {
     public class FileXml
     {
-        private readonly string Conn = "Data Source=DESKTOP-7LG4SE5;Initial Catalog=QuanLyShopTruyenVaVatPham;Integrated Security=true";
+        private readonly string Conn = "Data Source=LAPTOP-TSJB60FC;Initial Catalog=QuanLyShopTruyenVaVatPham;Integrated Security=true";
 
         public string DuongDan(string tenFile)
         {

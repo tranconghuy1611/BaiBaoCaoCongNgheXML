@@ -36,4 +36,10 @@
     <HoTen>Trần Thị B</HoTen>
     <ChucVu>Nhân viên</ChucVu>
   </NhanVien>
+  <NhanVien>
+    <MaNV>nv003</MaNV>
+    <MatKhau>123456</MatKhau>
+    <HoTen>Trần Thị D</HoTen>
+    <ChucVu>Nhân viên</ChucVu>
+  </NhanVien>
 </Root>

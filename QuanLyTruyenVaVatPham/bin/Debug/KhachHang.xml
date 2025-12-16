@@ -36,10 +36,4 @@
     <DienThoai>0935123456</DienThoai>
     <DiemTichLuy>300</DiemTichLuy>
   </KhachHang>
-  <KhachHang>
-    <MaKH>KH004</MaKH>
-    <HoTen>Lê Văn D</HoTen>
-    <DienThoai>0918234567</DienThoai>
-    <DiemTichLuy>0</DiemTichLuy>
-  </KhachHang>
 </Root>

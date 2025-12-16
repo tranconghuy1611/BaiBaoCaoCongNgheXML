@@ -49,3 +49,20 @@ C:\Users\LOQ\Downloads\QuanLyTruyenVaVatPham (2)\QuanLyTruyenVaVatPham\QuanLyTru
 C:\Users\LOQ\Downloads\QuanLyTruyenVaVatPham (2)\QuanLyTruyenVaVatPham\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.csproj.CoreCompileInputs.cache
 C:\Users\LOQ\Downloads\QuanLyTruyenVaVatPham (2)\QuanLyTruyenVaVatPham\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.exe
 C:\Users\LOQ\Downloads\QuanLyTruyenVaVatPham (2)\QuanLyTruyenVaVatPham\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.pdb
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\bin\Debug\QuanLyTruyenVaVatPham.exe.config
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\bin\Debug\QuanLyTruyenVaVatPham.exe
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\bin\Debug\QuanLyTruyenVaVatPham.pdb
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.csproj.AssemblyReference.cache
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmChiTietHoaDon.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmDangNhap.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmDoiMatKhau.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmHeThong.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmHoaDon.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmKhachHang.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmQuanLySanPham.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Gui.frmTaiKhoanNV.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.Properties.Resources.resources
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.csproj.GenerateResource.cache
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.csproj.CoreCompileInputs.cache
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.exe
+C:\Users\hung0\Downloads\BaiBaoCaoCongNgheXML\QuanLyTruyenVaVatPham\obj\Debug\QuanLyTruyenVaVatPham.pdb
