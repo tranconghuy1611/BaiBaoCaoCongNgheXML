@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<Root>
+  <xs:schema id="Root" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Root" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="ChiTietHoaDon">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaHD" type="xs:string" minOccurs="0" />
+                <xs:element name="MaSP" type="xs:string" minOccurs="0" />
+                <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+                <xs:element name="DonGia" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <ChiTietHoaDon>
+    <MaHD>HD051225001</MaHD>
+    <MaSP>SP002</MaSP>
+    <SoLuong>1</SoLuong>
+    <DonGia>3500000</DonGia>
+  </ChiTietHoaDon>
+  <ChiTietHoaDon>
+    <MaHD>HD051225001</MaHD>
+    <MaSP>SP003</MaSP>
+    <SoLuong>1</SoLuong>
+    <DonGia>25000</DonGia>
+  </ChiTietHoaDon>
+</Root>

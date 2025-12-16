@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<Root>
+  <xs:schema id="Root" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Root" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="KhachHang">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaKH" type="xs:string" minOccurs="0" />
+                <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+                <xs:element name="DienThoai" type="xs:string" minOccurs="0" />
+                <xs:element name="DiemTichLuy" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <KhachHang>
+    <MaKH>KH001</MaKH>
+    <HoTen>Trần Thị B</HoTen>
+    <DienThoai>0909123456</DienThoai>
+    <DiemTichLuy>150</DiemTichLuy>
+  </KhachHang>
+  <KhachHang>
+    <MaKH>KH002</MaKH>
+    <HoTen>Lê Văn C</HoTen>
+    <DienThoai>0918234567</DienThoai>
+    <DiemTichLuy>80</DiemTichLuy>
+  </KhachHang>
+  <KhachHang>
+    <MaKH>KH003</MaKH>
+    <HoTen>Phạm Minh Đức</HoTen>
+    <DienThoai>0935123456</DienThoai>
+    <DiemTichLuy>300</DiemTichLuy>
+  </KhachHang>
+  <KhachHang>
+    <MaKH>KH004</MaKH>
+    <HoTen>Lê Văn D</HoTen>
+    <DienThoai>0918234567</DienThoai>
+    <DiemTichLuy>0</DiemTichLuy>
+  </KhachHang>
+</Root>

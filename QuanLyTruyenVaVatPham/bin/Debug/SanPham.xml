@@ -1,0 +1,51 @@
+<?xml version="1.0" standalone="yes"?>
+<Root>
+  <xs:schema id="Root" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Root" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="SanPham">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaSP" type="xs:string" minOccurs="0" />
+                <xs:element name="TenSP" type="xs:string" minOccurs="0" />
+                <xs:element name="MaLoai" type="xs:int" minOccurs="0" />
+                <xs:element name="TacGia_HangSX" type="xs:string" minOccurs="0" />
+                <xs:element name="GiaBan" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SoLuongTon" type="xs:int" minOccurs="0" />
+                <xs:element name="HinhAnh" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <SanPham>
+    <MaSP>SP001</MaSP>
+    <TenSP>One Piece - Tập 110</TenSP>
+    <MaLoai>1</MaLoai>
+    <TacGia_HangSX>Eiichiro Oda</TacGia_HangSX>
+    <GiaBan>28000</GiaBan>
+    <SoLuongTon>100</SoLuongTon>
+    <HinhAnh>Images/op110.jpg</HinhAnh>
+  </SanPham>
+  <SanPham>
+    <MaSP>SP002</MaSP>
+    <TenSP>Figure Gojo Satoru 1/7 Scale</TenSP>
+    <MaLoai>2</MaLoai>
+    <TacGia_HangSX>Good Smile Company</TacGia_HangSX>
+    <GiaBan>3500000</GiaBan>
+    <SoLuongTon>5</SoLuongTon>
+    <HinhAnh>Images/gojo.jpg</HinhAnh>
+  </SanPham>
+  <SanPham>
+    <MaSP>SP003</MaSP>
+    <TenSP>Jujutsu Kaisen - Tập 25</TenSP>
+    <MaLoai>1</MaLoai>
+    <TacGia_HangSX>Gege Akutami</TacGia_HangSX>
+    <GiaBan>25000</GiaBan>
+    <SoLuongTon>80</SoLuongTon>
+    <HinhAnh>Images/jjk25.jpg</HinhAnh>
+  </SanPham>
+</Root>

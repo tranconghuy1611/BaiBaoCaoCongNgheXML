@@ -1,0 +1,426 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\gui\\frmdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\gui\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\hethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\hethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\gui\\frmhethong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmhethong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\class\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\class\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|c:\\users\\hung0\\downloads\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\quanlytruyenvavatpham\\gui\\frmquanlyvatpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmquanlyvatpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmtaikhoannv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmtaikhoannv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmquanlyvatpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmquanlyvatpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\quanlytruyenvavatpham\\gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9461BAD-4D83-432C-B0DC-6E1722901F60}|QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham.csproj|solutionrelative:quanlytruyenvavatpham\\gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:23:05.67Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\KhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\KhachHang.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\KhachHang.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\KhachHang.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAIwDUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:10:33.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmHeThong.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAvwDwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:17:32.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAewJkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:37:43.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileXml.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\FileXml.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\FileXml.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\FileXml.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\FileXml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAwwBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:07:22.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmHeThong.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs [Design]",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:30:16.552Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HeThong.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\HeThong.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\HeThong.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\HeThong.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\HeThong.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:08:25.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\NhanVien.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:09:12.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Program.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Program.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:22:59.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmHeThong.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.Designer.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHeThong.Designer.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmHeThong.Designer.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAkwKgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:17:51.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmDangNhap.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.Designer.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.Designer.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmDangNhap.Designer.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv1UAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:47:57.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\SanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\SanPham.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\SanPham.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\SanPham.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:09:56.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\HoaDon.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\HoaDon.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:11:03.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmChiTietHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmChiTietHoaDon.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmChiTietHoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmChiTietHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:21:37.375Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChiTietHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\ChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Class\\ChiTietHoaDon.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Class\\ChiTietHoaDon.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Class\\ChiTietHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:11:37.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "ToolTip": "D:\\visual.net\\c#1\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:09:08.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmHoaDon.cs",
+              "ToolTip": "D:\\visual.net\\c#1\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:16:28.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "ToolTip": "D:\\visual.net\\c#1\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:18:21.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmQuanLyVatPham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs [Design]",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:19:42.451Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmTaiKhoanNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmTaiKhoanNV.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmTaiKhoanNV.cs",
+              "ToolTip": "D:\\visual.net\\c#1\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmTaiKhoanNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:17:07.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmKhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAEwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:47:43.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmQuanLyVatPham.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmQuanLyVatPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAEwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:56:34.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmDoiMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\hung0\\Downloads\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "RelativeToolTip": "QuanLyTruyenVaVatPham\\Gui\\frmDoiMatKhau.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAArwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:10:37.295Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 312,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
